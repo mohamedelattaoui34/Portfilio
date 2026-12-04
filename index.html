@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="antialiased">
+<canvas id="net" class="fixed inset-0 z-0 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
 
 <header class="sticky top-0 z-20 px-3 pt-3 grid grid-cols-[1fr_auto_1fr] items-center max-w-6xl mx-auto">
   <a href="#" class="hidden md:block text-xl font-medium">Mohamed<span class="mute"> E.A.</span></a>
@@ -20,18 +21,20 @@
   <a href="#contact" class="btn text-sm hidden md:block justify-self-end">Get in touch</a>
 </header>
 
-<main class="px-3 md:px-6 space-y-3 max-w-6xl mx-auto py-3">
+<main class="relative z-10 px-3 md:px-6 space-y-3 max-w-6xl mx-auto py-3">
 
   <!-- Hero -->
-  <section id="top" class="card relative isolate overflow-hidden text-center px-6 py-20 md:py-28">
-    <canvas id="net" class="absolute inset-0 -z-10 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
-    <img class="fade mx-auto w-52 h-52 md:w-72 md:h-72 rounded-full object-cover shadow-2xl ring-4 ring-[#4f46e5]/30" style="object-position:center 5%" alt="Portrait of Mohamed El Attaoui" src="image.jpeg">
-    <span class="chip inline-block px-4 py-1 text-sm mt-8 fade" style="--d:100ms">Open to opportunities</span>
-    <h1 class="split text-5xl md:text-7xl font-light leading-[1.05] mt-6 max-w-3xl mx-auto">Mohamed El Attaoui</h1>
-    <p class="split text-xl md:text-2xl mt-5">Young Computer Engineering Graduate</p>
-    <p class="split mute mt-3">ENSA Tétouan · Morocco</p>
-    <p class="split mute mt-3 max-w-md mx-auto">Specialized in Systèmes et Aide à la Décision. A young graduate looking for career opportunities.</p>
-    <div class="mt-8 flex gap-3 justify-center fade" style="--d:600ms"><a href="#projects" class="btn-o">See projects</a><a href="#contact" class="btn">Contact me</a></div>
+  <section id="top" class="card hero relative isolate overflow-hidden text-center px-6 py-20 md:py-28">
+    <canvas id="hero-net" class="absolute inset-0 z-0 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
+    <div class="relative z-10">
+      <img class="fade mx-auto w-52 h-52 md:w-72 md:h-72 rounded-full object-cover shadow-2xl ring-4 ring-[#4f46e5]/30" style="object-position:center 5%" alt="Portrait of Mohamed El Attaoui" src="image.jpeg">
+      <span class="chip inline-block px-4 py-1 text-sm mt-8 fade" style="--d:100ms">Open to opportunities</span>
+      <h1 class="split text-5xl md:text-7xl font-light leading-[1.05] mt-6 max-w-3xl mx-auto">Mohamed El Attaoui</h1>
+      <p class="split text-xl md:text-2xl mt-5">Young Computer Engineering Graduate</p>
+      <p class="split mute mt-3">ENSA Tétouan · Morocco</p>
+      <p class="split mute mt-3 max-w-md mx-auto">Specialized in Systèmes et Aide à la Décision. A young graduate looking for career opportunities.</p>
+      <div class="mt-8 flex gap-3 justify-center fade" style="--d:600ms"><a href="#projects" class="btn-o">See projects</a><a href="#contact" class="btn">Contact me</a></div>
+    </div>
   </section>
 
   <!-- Marquee -->
@@ -255,7 +258,7 @@
   </section>
 </main>
 
-<footer class="mx-3 md:mx-auto max-w-6xl mb-3 rounded-[2rem] bg-[#0d0d12] text-white px-6 py-8 md:px-12 flex flex-wrap justify-between gap-3 text-sm text-white/60">
+<footer class="relative z-10 mx-3 md:mx-auto max-w-6xl mb-3 rounded-[2rem] bg-[#0d0d12] text-white px-6 py-8 md:px-12 flex flex-wrap justify-between gap-3 text-sm text-white/60">
   <span class="text-white">Mohamed El Attaoui</span><span>© 2026 · ENSA Tétouan, Morocco</span>
 </footer>
 
