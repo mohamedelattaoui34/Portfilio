@@ -1,0 +1,46 @@
+document.querySelectorAll('.split').forEach(el=>{
+  const words=el.textContent.trim().split(/\s+/);
+  el.setAttribute('aria-label',words.join(' '));
+  el.innerHTML=words.map((w,i)=>`<span class="w" aria-hidden="true" style="--i:${i}">${w}</span>`).join(' ');
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.split,.fade').forEach(el=>io.observe(el));
+
+(() => {
+  const cv=document.getElementById('net');if(!cv)return;
+  const ctx=cv.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let W,H,dpr,nodes=[],run=true;
+  const rnd=(a,b)=>a+Math.random()*(b-a);
+  function size(){
+    dpr=Math.min(devicePixelRatio||1,2);
+    W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.max(22,Math.min(70,Math.round(W*H/16000)));
+    nodes=Array.from({length:n},()=>({x:rnd(0,W),y:rnd(0,H),vx:rnd(-.25,.25),vy:rnd(-.25,.25),r:rnd(1.5,4.5)}));
+  }
+  function draw(){
+    const col=getComputedStyle(document.documentElement).getPropertyValue('--mute').trim()||'#777';
+    ctx.clearRect(0,0,W,H);ctx.fillStyle=col;ctx.strokeStyle=col;
+    const L=Math.min(170,Math.max(110,W/6));
+    for(let i=0;i<nodes.length;i++){
+      const a=nodes[i];
+      for(let j=i+1;j<nodes.length;j++){
+        const b=nodes[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+        if(d<L){ctx.globalAlpha=(1-d/L)*.45;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}
+      }
+    }
+    ctx.globalAlpha=.75;
+    for(const a of nodes){ctx.beginPath();ctx.arc(a.x,a.y,a.r,0,6.283);ctx.fill()}
+    ctx.globalAlpha=1;
+  }
+  function step(){
+    if(run){
+      for(const a of nodes){a.x+=a.vx;a.y+=a.vy;if(a.x<-10||a.x>W+10)a.vx*=-1;if(a.y<-10||a.y>H+10)a.vy*=-1}
+      draw();
+    }
+    requestAnimationFrame(step);
+  }
+  size();draw();
+  new ResizeObserver(()=>{size();draw()}).observe(cv);
+  new IntersectionObserver(e=>{run=e[0].isIntersecting&&!reduce}).observe(cv);
+  if(!reduce)requestAnimationFrame(step);
+})();

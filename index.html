@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed El Attaoui – Computer Engineer</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased">
+
+<header class="sticky top-0 z-20 px-3 pt-3 grid grid-cols-[1fr_auto_1fr] items-center max-w-6xl mx-auto">
+  <a href="#" class="hidden md:block text-xl font-medium">Mohamed<span class="mute"> E.A.</span></a>
+  <nav class="col-start-2 flex items-center gap-3 sm:gap-9 rounded-full px-4 sm:px-9 py-3.5 text-sm sm:text-base shadow-[0_6px_24px_rgba(0,0,0,.08)]" style="background:var(--card)" aria-label="Main">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="btn text-sm hidden md:block justify-self-end">Get in touch</a>
+</header>
+
+<main class="px-3 md:px-6 space-y-3 max-w-6xl mx-auto py-3">
+
+  <!-- Hero -->
+  <section id="top" class="card relative isolate overflow-hidden text-center px-6 py-20 md:py-28">
+    <canvas id="net" class="absolute inset-0 -z-10 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
+    <img class="fade mx-auto w-52 h-52 md:w-72 md:h-72 rounded-full object-cover shadow-2xl ring-4 ring-[#4f46e5]/30" style="object-position:center 5%" alt="Portrait of Mohamed El Attaoui" src="image.jpeg">
+    <span class="chip inline-block px-4 py-1 text-sm mt-8 fade" style="--d:100ms">Open to opportunities</span>
+    <h1 class="split text-5xl md:text-7xl font-light leading-[1.05] mt-6 max-w-3xl mx-auto">Mohamed El Attaoui</h1>
+    <p class="split text-xl md:text-2xl mt-5">Young Computer Engineering Graduate</p>
+    <p class="split mute mt-3">ENSA Tétouan · Morocco</p>
+    <p class="split mute mt-3 max-w-md mx-auto">Specialized in Systèmes et Aide à la Décision. A young graduate looking for career opportunities.</p>
+    <div class="mt-8 flex gap-3 justify-center fade" style="--d:600ms"><a href="#projects" class="btn-o">See projects</a><a href="#contact" class="btn">Contact me</a></div>
+  </section>
+
+  <!-- Marquee -->
+  <section class="card py-8 md:py-10 marquee" aria-label="Skills">
+    <div class="track text-4xl md:text-6xl font-light tracking-tight">
+      <span>Java/JEE &nbsp;•&nbsp; Spring Boot &nbsp;•&nbsp; Laravel &nbsp;•&nbsp; React &nbsp;•&nbsp; Salesforce &nbsp;•&nbsp; SAP &nbsp;•&nbsp; Machine Learning &nbsp;•&nbsp;</span>
+      <span aria-hidden="true">Java/JEE &nbsp;•&nbsp; Spring Boot &nbsp;•&nbsp; Laravel &nbsp;•&nbsp; React &nbsp;•&nbsp; Salesforce &nbsp;•&nbsp; SAP &nbsp;•&nbsp; Machine Learning &nbsp;•&nbsp;</span>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="card px-6 py-16 md:px-12 grid lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-14 items-center">
+    <div>
+      <span class="chip inline-flex items-center gap-2 px-4 py-1 text-sm fade"><i class="w-1.5 h-1.5 rounded-full bg-[var(--acc)]"></i>Background</span>
+      <h2 class="split text-3xl md:text-5xl font-light mt-6 leading-tight">From academic engineering to professional life.</h2>
+      <p class="mute mt-5 max-w-lg fade">I am a computer engineer moving from the classroom to real projects, with a focus on software, data and decision-making systems.</p>
+      <ul class="mt-8 space-y-3">
+        <li class="fade bd rounded-2xl p-4 flex gap-4 items-start">
+          <span class="shrink-0 grid place-items-center w-9 h-9 rounded-full grad text-white"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>
+          <div><b class="font-medium">Engineering degree in Computer Science</b><div class="mute text-sm mt-0.5">ENSA Tétouan, specialized in Systèmes et Aide à la Décision.</div></div>
+        </li>
+        <li class="fade bd rounded-2xl p-4 flex gap-4 items-start" style="--d:120ms">
+          <span class="shrink-0 grid place-items-center w-9 h-9 rounded-full grad text-white"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>
+          <div><b class="font-medium">Areas of interest</b><div class="mute text-sm mt-0.5">Software engineering, information systems, AI and business intelligence.</div></div>
+        </li>
+      </ul>
+    </div>
+    <div class="grid grid-cols-2 gap-3">
+      <div class="fade grad text-white rounded-3xl p-7 col-span-2 relative overflow-hidden">
+        <div class="text-white/70 text-sm">Degree</div>
+        <b class="block text-5xl md:text-6xl font-light mt-2">Eng.</b>
+        <div class="text-white/85 mt-1">Computer Science</div>
+        <svg class="absolute -right-4 -bottom-6 opacity-20" width="150" height="150" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+      </div>
+      <div class="chip rounded-3xl p-6 fade" style="--d:120ms"><div class="mute text-sm">School</div><b class="block text-3xl font-light mt-1">ENSA</b><div class="mute text-sm mt-1">Tétouan, Morocco</div></div>
+      <div class="chip rounded-3xl p-6 fade" style="--d:240ms"><div class="mute text-sm flex items-center gap-2"><i class="relative flex w-2 h-2"><i class="absolute inset-0 rounded-full bg-emerald-400 animate-ping opacity-75"></i><i class="relative w-2 h-2 rounded-full bg-emerald-500"></i></i>Availability</div><b class="block text-3xl font-light mt-1">3+ mo</b><div class="mute text-sm mt-1">Internship open</div></div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="card px-6 py-16 md:px-12">
+    <span class="chip inline-block px-4 py-1 text-sm fade">Technical skills</span>
+    <h2 class="split text-3xl md:text-5xl font-light mt-6">Tools I build with</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-10">
+      <div class="fade bd rounded-3xl p-5"><b class="font-medium">Backend</b><p class="mute text-sm mt-2">Java/JEE, Spring Boot, Laravel, .NET</p></div>
+      <div class="fade bd rounded-3xl p-5" style="--d:80ms"><b class="font-medium">Frontend</b><p class="mute text-sm mt-2">React, Vue.js</p></div>
+      <div class="fade bd rounded-3xl p-5" style="--d:160ms"><b class="font-medium">ERP / CRM</b><p class="mute text-sm mt-2">Salesforce, SAP, Odoo</p></div>
+      <div class="fade bd rounded-3xl p-5" style="--d:240ms"><b class="font-medium">AI</b><p class="mute text-sm mt-2">Machine Learning, Embeddings, Vectorization</p></div>
+      <div class="fade bd rounded-3xl p-5" style="--d:320ms"><b class="font-medium">Database</b><p class="mute text-sm mt-2">MySQL, SQL</p></div>
+      <div class="fade bd rounded-3xl p-5" style="--d:400ms"><b class="font-medium">BI</b><p class="mute text-sm mt-2">Business Intelligence, Decision Support Systems</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="card px-6 py-16 md:px-12">
+    <span class="chip inline-block px-4 py-1 text-sm fade">Projects &amp; experience</span>
+    <h2 class="split text-3xl md:text-5xl font-light mt-6">Things I have built</h2>
+    <div class="grid md:grid-cols-3 gap-3 mt-10">
+      <article class="fade grad text-white rounded-3xl overflow-hidden">
+        <div class="project-gallery grid grid-cols-2 gap-2 p-4">
+          <a href="1792346035891.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1792346035891.jpg" alt="AI Ticketing Assistant dashboard" loading="lazy"></a>
+          <a href="ai-ticketing-dashboard-overview.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="ai-ticketing-dashboard-overview.jpg" alt="AI Ticketing Assistant open-ticket dashboard overview" loading="lazy"></a>
+          <a href="1792346034247.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1792346034247.jpg" alt="AI Ticketing Assistant sign-in screen" loading="lazy"></a>
+          <a href="1792593704003.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1792593704003.jpg" alt="AI Ticketing Assistant ticket list" loading="lazy"></a>
+          <a href="1790376289802.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1790376289802.jpg" alt="AI Ticketing Assistant ticket import screen" loading="lazy"></a>
+        </div>
+        <div class="p-6"><span class="text-white/70 text-sm">01 · PFE</span><h3 class="text-2xl mt-2">AI Jira Ticket Assistant</h3>
+          <ul class="text-white/85 text-sm mt-4 space-y-1.5"><li>• AI-powered ticket analysis</li><li>• Embeddings and vectorization</li><li>• Similarity matching between Jira issues</li><li>• SLA monitoring and notifications</li></ul></div>
+      </article>
+      <article class="fade bd rounded-3xl overflow-hidden" style="--d:120ms">
+        <div class="project-gallery grid grid-cols-2 gap-2 p-4">
+          <a href="1790376286617.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1790376286617.jpg" alt="Auria hotel homepage and room listings" loading="lazy"></a>
+          <a href="1790376280801.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1790376280801.jpg" alt="Auria hotel contact page" loading="lazy"></a>
+          <a href="1790376246557.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1790376246557.jpg" alt="Auria booking and room selection page" loading="lazy"></a>
+        </div>
+        <div class="p-6"><span class="mute text-sm">02</span><h3 class="text-2xl mt-2">Auria Platform</h3>
+          <ul class="mute text-sm mt-4 space-y-1.5"><li>• Hotel management platform</li><li>• Laravel, Vue.js and MySQL</li></ul></div>
+      </article>
+      <article class="fade bd rounded-3xl overflow-hidden" style="--d:240ms">
+        <div class="project-gallery grid grid-cols-2 gap-2 p-4">
+          <a href="salesforce-leave-dashboard.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="salesforce-leave-dashboard.jpg" alt="Salesforce leave portal dashboard with balances and charts" loading="lazy"></a>
+          <a href="salesforce-add-employee.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="salesforce-add-employee.jpg" alt="Salesforce employee creation form" loading="lazy"></a>
+          <a href="salesforce-new-leave-request.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="salesforce-new-leave-request.jpg" alt="Salesforce new leave request form" loading="lazy"></a>
+          <a href="salesforce-leave-type-details.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="salesforce-leave-type-details.jpg" alt="Salesforce leave type details" loading="lazy"></a>
+        </div>
+        <div class="p-6"><span class="mute text-sm">03</span><h3 class="text-2xl mt-2">Salesforce HR &amp; Leave Management</h3>
+          <p class="mute text-sm mt-4">A Salesforce HR portal for employee records and leave administration, with request workflows, leave balances, and reporting dashboards.</p>
+          <ul class="mute text-sm mt-4 space-y-1.5"><li>• Employee management</li><li>• Leave requests and approval workflows</li><li>• Leave balances and HR dashboards</li></ul></div>
+      </article>
+      <article class="fade bd rounded-3xl overflow-hidden" style="--d:360ms">
+        <div class="project-gallery grid grid-cols-2 gap-2 p-4">
+          <a href="1749830001667.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1749830001667.jpg" alt="CampShare homepage for camping equipment rentals" loading="lazy"></a>
+          <a href="1749829999750.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1749829999750.jpg" alt="CampShare equipment catalog" loading="lazy"></a>
+          <a href="1749830001494.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1749830001494.jpg" alt="CampShare premium equipment listings" loading="lazy"></a>
+          <a href="1749829994328.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1749829994328.jpg" alt="CampShare product presentation" loading="lazy"></a>
+          <a href="1749829994727.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="1749829994727.jpg" alt="CampShare project team" loading="lazy"></a>
+        </div>
+        <div class="p-6"><span class="mute text-sm">04</span><h3 class="text-2xl mt-2">CampShare</h3>
+          <ul class="mute text-sm mt-4 space-y-1.5"><li>• Peer-to-peer camping equipment rental</li><li>• Browse and discover outdoor gear</li><li>• <a class="underline underline-offset-4" href="https://www.campshare.live/" target="_blank" rel="noopener noreferrer">Visit CampShare</a></li></ul></div>
+      </article>
+      <article class="fade bd rounded-3xl overflow-hidden" style="--d:480ms">
+        <div class="project-gallery project-gallery-single p-4">
+          <a href="sap-leave-request-dashboard.jpg" target="_blank" rel="noopener noreferrer"><img class="project-image" src="sap-leave-request-dashboard.jpg" alt="SAP leave request dashboard with request status summary and request form" loading="lazy"></a>
+        </div>
+        <div class="p-6"><span class="mute text-sm">05</span><h3 class="text-2xl mt-2">SAP Leave Request Management</h3>
+          <p class="mute text-sm mt-4">An employee leave management application for submitting requests, tracking their status, and reviewing request summaries in one dashboard.</p></div>
+      </article>
+    </div>
+    <div class="mt-8 text-center fade">
+      <a href="https://www.linkedin.com/in/mohamed-el-attaoui-844b11338/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-[#0a66c2] px-6 py-3 font-medium text-white hover:bg-[#004182] transition-colors">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="3" fill="white"/><path d="M7 10v7M7 7v.01M11 17v-7h3v1.2c.5-.9 1.3-1.4 2.4-1.4 2 0 2.6 1.3 2.6 3.4V17h-3v-3.4c0-1-.2-1.6-1.1-1.6s-1.3.7-1.3 1.7V17h-2.6Z" fill="#0a66c2" stroke="#0a66c2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+        Check LinkedIn for more
+      </a>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="card px-6 py-16 md:px-12">
+    <span class="chip inline-block px-4 py-1 text-sm fade">Certifications</span>
+    <h2 class="split text-3xl md:text-5xl font-light mt-6">Credentials and continued learning</h2>
+    <div class="grid md:grid-cols-3 gap-3 mt-10">
+      <a class="fade bd rounded-3xl overflow-hidden certificate-card" href="1795462095427.jpg" target="_blank" rel="noopener noreferrer" aria-label="View SAP Certified Back-End Developer - ABAP Cloud certificate">
+        <img src="1795462095427.jpg" alt="SAP Certified Back-End Developer - ABAP Cloud certificate" loading="lazy">
+        <div class="p-5"><h3 class="font-medium">SAP Certified - Back-End Developer - ABAP Cloud</h3><p class="mute text-sm mt-2">Issued November 2026 · Valid through November 2027</p></div>
+      </a>
+      <a class="fade bd rounded-3xl overflow-hidden certificate-card" href="1795014288445.jpg" target="_blank" rel="noopener noreferrer" style="--d:120ms" aria-label="View Building Data Models with ABAP Dictionary and Core Data Services certificate">
+        <img src="1795014288445.jpg" alt="SAP course completion certificate for Building Data Models with the ABAP Dictionary and ABAP Core Data Services" loading="lazy">
+        <div class="p-5"><h3 class="font-medium">Building Data Models with ABAP Dictionary and Core Data Services</h3><p class="mute text-sm mt-2">SAP Learning · November 2026</p></div>
+      </a>
+      <a class="fade bd rounded-3xl overflow-hidden certificate-card" href="1786300837623.jpg" target="_blank" rel="noopener noreferrer" style="--d:240ms" aria-label="View SAP Professional Fundamentals certificate">
+        <img src="1786300837623.jpg" alt="SAP Professional Fundamentals course certificate" loading="lazy">
+        <div class="p-5"><h3 class="font-medium">SAP Professional Fundamentals</h3><p class="mute text-sm mt-2">Coursera · August 2026</p></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Community involvement -->
+  <section class="card px-6 py-16 md:px-12">
+    <span class="chip inline-block px-4 py-1 text-sm fade">Community involvement</span>
+    <h2 class="split text-3xl md:text-5xl font-light mt-6">Educational support and solidarity</h2>
+    <div class="grid lg:grid-cols-[1fr_1.2fr] gap-8 mt-10 items-center">
+      <div class="fade">
+        <h3 class="text-2xl font-light">Elpis · Educational support for children</h3>
+        <p class="mute mt-3">Contributing to children’s learning and a supportive school community.</p>
+        <ul class="mute text-sm mt-5 space-y-2">
+          <li>• Supporting children’s education</li>
+          <li>• Facilitating educational activities</li>
+          <li>• Communication and teamwork</li>
+          <li>• Listening, responsibility and solidarity</li>
+          <li>• Participation in school life</li>
+        </ul>
+      </div>
+      <div class="grid grid-cols-2 gap-3 fade" style="--d:120ms">
+        <a href="1795441365098.jpg" target="_blank" rel="noopener noreferrer"><img class="community-image" src="1795441365098.jpg" alt="Elpis community initiative logo" loading="lazy"></a>
+        <a href="1792270706714.jpg" target="_blank" rel="noopener noreferrer"><img class="community-image" src="1792270706714.jpg" alt="School building connected to the educational support initiative" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recommendations -->
+  <section id="recommendations" class="card px-6 py-16 md:px-12">
+    <span class="chip inline-block px-4 py-1 text-sm fade">Recommendations</span>
+    <h2 class="split text-3xl md:text-5xl font-light mt-6">What colleagues say</h2>
+    <div class="grid md:grid-cols-2 gap-3 mt-10">
+      <article class="fade bd rounded-3xl p-6">
+        <blockquote class="mute">“Mohamed was exceptionally active and collaborative in our JEE projects, consistently demonstrating solid technical expertise, problem-solving skills, and a commitment to best practices. In addition to his full-stack and Java/JEE capabilities, Mohamed also stood out in collaborative development by building a secure chat application using TCP/IP sockets integrated with ECDSA for authentication and AES encryption for secure data transmission.”</blockquote>
+        <div class="mt-6"><a class="font-medium underline underline-offset-4" href="https://www.linkedin.com/in/el-khoukh-marwane-48b5262a8/" target="_blank" rel="noopener noreferrer">El Khoukh Marwane</a><p class="mute text-sm mt-1">Full Stack Engineer · Studied together at ENSA Tétouan · August 11, 2026</p></div>
+      </article>
+      <article class="fade bd rounded-3xl p-6" style="--d:120ms">
+        <blockquote class="mute">“Mohamed stood out for his rigor and genuine passion for learning — qualities that clearly carried him far. It’s been great to watch him grow into a Software Engineering graduate from ENSA Tétouan, now skilled in AI, Full-Stack Development (Java/JEE, .NET, MERN), and enterprise systems like SAP ERP and Odoo. Knowing him personally for so many years, I can vouch not only for his technical dedication but also for his strong character — hardworking, curious, and always striving to improve.”</blockquote>
+        <div class="mt-6"><a class="font-medium underline underline-offset-4" href="https://www.linkedin.com/in/ziadbensaada/" target="_blank" rel="noopener noreferrer">Ziad Ben Saada</a><p class="mute text-sm mt-1">Network &amp; Security Engineer · Studied together · August 10, 2026</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Ambitions -->
+  <section class="grad rounded-[2rem] px-6 py-16 md:px-16 text-white">
+    <span class="inline-block px-4 py-1 text-sm rounded-full bg-white/20 fade">Current ambitions</span>
+    <h2 class="split text-3xl md:text-5xl font-light mt-6 max-w-2xl">Ready for my first professional opportunity as a computer engineer.</h2>
+    <ul class="fade mt-6 space-y-2 text-white/85 max-w-xl">
+      <li>• Join companies such as Capgemini, Oracle, Expleo and others.</li>
+      <li>• Develop my expertise in Salesforce, SAP and AI.</li>
+      <li>• Open to a 3+ month internship to demonstrate my technical abilities.</li>
+    </ul>
+  </section>
+
+  <!-- Beyond programming -->
+  <section class="card px-6 py-16 md:px-12 text-center">
+    <span class="chip inline-block px-4 py-1 text-sm fade">Beyond programming</span>
+    <h2 class="split text-3xl md:text-5xl font-light mt-6">Strategy, play and learning</h2>
+    <div class="flex flex-wrap justify-center gap-3 mt-8 text-lg">
+      <span class="chip px-5 py-3 fade" style="--d:100ms">Football</span>
+      <span class="chip px-5 py-3 fade" style="--d:200ms">Music</span>
+      <span class="chip px-5 py-3 fade" style="--d:300ms">Strategic thinking &amp; continuous learning</span>
+      <a href="https://lichess.org/@/jocker1233" target="_blank" rel="noopener noreferrer" class="chip px-5 py-3 fade flex items-center gap-3 text-left hover:-translate-y-1 transition-transform" style="--d:400ms" aria-label="Chess player, 2100 Lichess rating. View Lichess profile">
+        <span class="grid place-items-center w-10 h-10 rounded-xl bg-white"><img src="lichess.webp" alt="" class="w-7 h-7" loading="lazy"></span>
+        <span><span class="block text-sm mute">Chess · Lichess</span><span class="block font-medium">2100 rating</span></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="grad rounded-[2rem] px-6 py-24 text-center text-white">
+    <h2 class="split text-4xl md:text-6xl font-light max-w-2xl mx-auto">Let’s build something together.</h2>
+    <p class="split mt-5 text-white/80 max-w-md mx-auto">Looking for my first role or a 3+ month internship in software, AI, ERP or decision support.</p>
+    <a href="mailto:your.email@example.com" class="inline-block mt-8 rounded-full bg-white text-black px-7 py-3 font-medium fade">Get in touch</a>
+    <nav class="mt-8 flex flex-wrap justify-center gap-3 text-sm" aria-label="Social profiles">
+      <a href="https://www.instagram.com/ry2dr_2/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-[#262626] hover:bg-white/90 transition-colors" aria-label="Instagram">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><defs><linearGradient id="instagram-gradient" x1="3" y1="21" x2="21" y2="3" gradientUnits="userSpaceOnUse"><stop stop-color="#feda75"/><stop offset=".45" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5" stroke="url(#instagram-gradient)" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="url(#instagram-gradient)" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="#d62976"/></svg>
+        Instagram
+      </a>
+      <a href="https://www.linkedin.com/in/mohamed-el-attaoui-844b11338/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-[#0a66c2] hover:bg-white/90 transition-colors" aria-label="LinkedIn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="3" fill="#0a66c2"/><path d="M7 10v7M7 7v.01M11 17v-7h3v1.2c.5-.9 1.3-1.4 2.4-1.4 2 0 2.6 1.3 2.6 3.4V17h-3v-3.4c0-1-.2-1.6-1.1-1.6s-1.3.7-1.3 1.7V17h-2.6Z" fill="white" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://lichess.org/@/jocker1233" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-[#629924] hover:bg-white/90 transition-colors" aria-label="Lichess">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 21h12v-2h-2v-3.2c0-2.1-1.2-3.8-3.1-4.8l-2.5-1.3 2.1-2.1-.7-3.1-4.1 1-3.1 3.2-1.2 4.1 3.2 2.3-.6 3.9H7v2Z" fill="#629924"/><circle cx="11" cy="7" r=".75" fill="white"/></svg>
+        Lichess
+      </a>
+    </nav>
+  </section>
+</main>
+
+<footer class="mx-3 md:mx-auto max-w-6xl mb-3 rounded-[2rem] bg-[#0d0d12] text-white px-6 py-8 md:px-12 flex flex-wrap justify-between gap-3 text-sm text-white/60">
+  <span class="text-white">Mohamed El Attaoui</span><span>© 2026 · ENSA Tétouan, Morocco</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
