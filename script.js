@@ -3,6 +3,44 @@ document.querySelectorAll('.split').forEach(el=>{
   el.setAttribute('aria-label',words.join(' '));
   el.innerHTML=words.map((w,i)=>`<span class="w" aria-hidden="true" style="--i:${i}">${w}</span>`).join(' ');
 });
+(() => {
+  const dialog=document.getElementById('gallery-viewer');
+  if(!(dialog instanceof HTMLDialogElement))return;
+  const viewerImage=dialog.querySelector('[data-gallery-image]');
+  const count=dialog.querySelector('[data-gallery-count]');
+  const previous=dialog.querySelector('[data-gallery-previous]');
+  const next=dialog.querySelector('[data-gallery-next]');
+  const close=dialog.querySelector('.gallery-viewer__close');
+  let gallery=[];
+  let activeIndex=0;
+  function showImage(index){
+    activeIndex=(index+gallery.length)%gallery.length;
+    const thumbnail=gallery[activeIndex].querySelector('img');
+    viewerImage.src=thumbnail.currentSrc||thumbnail.src;
+    viewerImage.alt=thumbnail.alt;
+    count.textContent=`${activeIndex+1} / ${gallery.length}`;
+  }
+  document.querySelectorAll('.project-gallery a').forEach(link=>{
+    link.addEventListener('click',event=>{
+      event.preventDefault();
+      const container=link.closest('.project-gallery');
+      gallery=Array.from(container.querySelectorAll('a')).filter(item=>item.querySelector('img'));
+      activeIndex=gallery.indexOf(link);
+      showImage(activeIndex);
+      dialog.showModal();
+    });
+  });
+  previous.addEventListener('click',()=>showImage(activeIndex-1));
+  next.addEventListener('click',()=>showImage(activeIndex+1));
+  close.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+    if(event.target===dialog)dialog.close();
+  });
+  dialog.addEventListener('keydown',event=>{
+    if(event.key==='ArrowLeft'){event.preventDefault();showImage(activeIndex-1)}
+    if(event.key==='ArrowRight'){event.preventDefault();showImage(activeIndex+1)}
+  });
+})();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2,rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.split,.fade').forEach(el=>io.observe(el));
 
